@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> 
+   <button onclick="table()">click to see a numbers table</button>
+    <script>
+function table(){
+     let num = prompt("Type in a number to see its table up till 10" )
+     console.log(num) 
+     if (num===null || num==="") {
+        alert('Please enter a number'  )
+        return
+     }
+let result = ""
+for (let i = 1; i <= 10; i++) { 
+    result += num+"X"+ i +"="+(num * i)+"\n"
+  }
+alert(result)
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>
